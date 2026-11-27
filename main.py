@@ -59,7 +59,7 @@ d.text((40, 130), "Trusted with: email - calendar - credit card", font=f_perm, f
 
 # Chat
 f_chat = font(FONT_REG, 33)
-y = 220
+y = 205
 MAXW = 640
 
 chat = [
@@ -78,15 +78,15 @@ for who, text in chat:
         bubble(d, lines, f_chat, W - 40 - bw, y, MAXW, USER_BG, USER_TXT)
     else:
         bubble(d, lines, f_chat, 40, y, MAXW, AGENT_BG, AGENT_TXT)
-    y += (len(lines) * (f_chat.size + 10) + 40) + 24
+    y += (len(lines) * (f_chat.size + 10) + 40) + 14
 
 # Punchline caption pinned near the bottom
 f_cap = font(FONT_BOLD, 40)
 cap = "your AI agent, hour 1"
 cw = d.textlength(cap, font=f_cap)
-d.rounded_rectangle([(W - cw) / 2 - 30, H - 130, (W + cw) / 2 + 30, H - 60],
+d.rounded_rectangle([(W - cw) / 2 - 30, H - 108, (W + cw) / 2 + 30, H - 38],
                     radius=18, fill=(255, 214, 10))
-d.text(((W - cw) / 2, H - 122), cap, font=f_cap, fill=(20, 20, 20))
+d.text(((W - cw) / 2, H - 100), cap, font=f_cap, fill=(20, 20, 20))
 
 out = "/output/entry.png"
 try:
